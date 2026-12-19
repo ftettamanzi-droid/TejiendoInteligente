@@ -1,0 +1,162 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #faf7f2;
+  color: #51463f;
+}
+
+.header {
+  background: #fff;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee5db;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #80634f;
+}
+
+.subtitle {
+  color: #9c8b7d;
+}
+
+.main {
+  max-width: 1100px;
+  margin: 55px auto;
+  padding: 0 25px;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.eyebrow {
+  color: #ad8769;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 36px;
+  color: #705541;
+}
+
+.welcome p {
+  color: #8e8177;
+  font-size: 17px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.option {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #eee5db;
+}
+
+.option-icon {
+  font-size: 34px;
+}
+
+.option h2 {
+  color: #80634f;
+}
+
+.option p {
+  color: #8e8177;
+  line-height: 1.6;
+}
+
+button {
+  background: #96745a;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #76563f;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #a39487;
+}
+
+@media (max-width: 650px) {
+  .options {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
+
+.calculator {
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #eee5db;
+}
+
+.calculator label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+  color: #80634f;
+}
+
+.calculator input,
+.calculator select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd0c3;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.calculator h2,
+.calculator h3 {
+  color: #80634f;
+}
+
+.results {
+  margin-top: 25px;
+  padding: 22px;
+  background: #faf3eb;
+  border-radius: 12px;
+}
+
+.results strong {
+  display: block;
+  font-size: 25px;
+  color: #80634f;
+  margin: 12px 0;
+}
